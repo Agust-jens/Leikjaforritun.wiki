@@ -7,7 +7,8 @@
 2. Game view = Það er sýn þið með allar myndavélarnar sem maður er búinn að setja
 3. Project = það sýnir allar skrár sem tengjast verkefninu þínu og er aðalleiðin til að fletta og finna eignir og aðrar verkefnaskrár í forritinu þínu.
 4. Hierarchy = það sýnir hvert GameObject inn í scene, eins og models, myndavélum og prefabs
-5. Inspector
+5. Inspector = Notaðu Inspector gluggann til að skoða og breyta eiginleikum og stillingum fyrir næstum allt í Unity Editor, þar á meðal
+Unity components, GameObjects, Materials, Assets, og in-Editor stilling
 
 
 **Top down**
