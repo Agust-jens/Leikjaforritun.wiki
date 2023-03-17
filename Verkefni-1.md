@@ -3,16 +3,11 @@
 [Kóði](https://github.com/Agust-jens/Leikjaforritun/tree/main/Kodi)
 
 [Video](https://www.youtube.com/watch?v=TP7w0f34LZY)
-1. Scene view
-2. Game view
-3. Project
-4. Hierarchy
+1. Scene view = það gagnvirk sýn þín inn í heiminn sem þú ert að búa til
+2. Game view = Það er sýn þið með allar myndavélarnar sem maður er búinn að setja
+3. Project = það sýnir allar skrár sem tengjast verkefninu þínu og er aðalleiðin til að fletta og finna eignir og aðrar verkefnaskrár í forritinu þínu.
+4. Hierarchy = það sýnir hvert GameObject inn í scene, eins og models, myndavélum og prefabs
 5. Inspector
 
 
 **Top down**
-1. Scene view
-2. Game view
-3. Project
-4. Hierarchy
-5. Inspector
