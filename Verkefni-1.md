@@ -13,5 +13,6 @@ Unity components, GameObjects, Materials, Assets, og in-Editor stilling
 
 **Top down**
 
-[Video](https://www.youtube.com/watch?v=GKguqqPYrS8)´
+[Kóði](https://github.com/Agust-jens/Leikjaforritun/tree/main/Kodi2)
 
+[Video](https://www.youtube.com/watch?v=GKguqqPYrS8)´
