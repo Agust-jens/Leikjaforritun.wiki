@@ -6,4 +6,4 @@
 
 [Asset Mappan](https://github.com/Agust-jens/Leikjaforritun/tree/main/Verkefni3)
 
-Ýta á R til þess að hlaða byssuna. Til þess að vinna þarf maður að ná 5 gul pickups
+Ýta á R til þess að hlaða byssuna. Til þess að vinna þarf maður að ná 5 gul coins (pickups)
